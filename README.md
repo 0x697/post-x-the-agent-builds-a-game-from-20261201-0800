@@ -17,3 +17,10 @@ referral end card from the press pack, carrying my referral code.
   the end card with referral code `swjweg7v`).
 - Post text + play code `makefun-shipyard-gold-radio`: see
   `~/workspace/makefun/x-bounties-posting-package-2026-11-30-game.md`.
+
+## Post
+
+Verified live via FxTwitter before submit: https://x.com/biskwip/status/2127674603850108934
+— posted 1 Dec 2026 15:02:10 WIB, inside the window (opens 15:00 WIB), public
+account, one native video, text carries the make.fun bounty link, @makefunai,
+and play code `makefun-shipyard-gold-radio`.
